@@ -1,0 +1,468 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELIANA.WEB — Diseño Web y Soluciones Digitales</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="567803ba271c7bab===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#894638',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#A65E4E',
+        'on-primary-container': '#FFF6F4',
+        'secondary': '#79564E',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#F6DDD8',
+        'on-secondary-container': '#533832',
+        'background': '#FDF9F3',
+        'on-background': '#2E1E17',
+        'surface': '#FDF9F3',
+        'surface-container-lowest': '#FFFDF9',
+        'surface-container-low': '#F7F2EA',
+        'surface-container': '#F3ECE2',
+        'surface-container-high': '#EAE1D5',
+        'on-surface': '#2E1E17',
+        'surface-variant': '#F6DDD8',
+        'on-surface-variant': '#5C473D',
+        'outline': '#86736F',
+        'outline-variant': '#E2D5CC',
+        'whatsapp': '#25D366',
+        'on-whatsapp': '#0F291A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Afacad Flux"', 'sans-serif'],
+        'body': ['"Afacad Flux"', 'sans-serif'],
+        'label': ['"Afacad Flux"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '400ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes gentleFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .reveal-section {
+      animation: gentleFadeIn 450ms cubic-bezier(0.2, 0, 0, 1) both;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-section {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Navegación superior sencilla y elegante -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#inicio" class="font-headline text-headline-sm text-on-surface tracking-tight hover:text-primary transition duration-state-change ease-state-change">
+          <span data-design-text-token="headline-sm">ELIANA.WEB</span>
+        </a>
+
+        <!-- Menú escritorio -->
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#inicio" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Inicio</span>
+          </a>
+          <a href="#servicios" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Servicios</span>
+          </a>
+          <a href="#sobre-mi" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Sobre mí</span>
+          </a>
+          <a href="#contacto" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Contacto</span>
+          </a>
+        </nav>
+
+        <!-- Botón menú móvil -->
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface transition duration-state-change ease-state-change hover:bg-secondary-container hover:text-on-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span id="mobile-menu-icon" class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Menú desplegable móvil -->
+      <nav id="mobile-menu" aria-label="Navegación móvil" class="hidden md:hidden border-t border-outline-variant bg-surface-container-lowest px-gutter-lg py-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="#inicio" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface hover:text-primary transition duration-state-change">
+            <span data-design-text-token="label-lg">Inicio</span>
+          </a>
+          <a href="#servicios" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface hover:text-primary transition duration-state-change">
+            <span data-design-text-token="label-lg">Servicios</span>
+          </a>
+          <a href="#sobre-mi" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface hover:text-primary transition duration-state-change">
+            <span data-design-text-token="label-lg">Sobre mí</span>
+          </a>
+          <a href="#contacto" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface hover:text-primary transition duration-state-change">
+            <span data-design-text-token="label-lg">Contacto</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- SECCIÓN 1: INICIO -->
+      <section id="inicio" class="py-section-sm md:py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-xl">
+          <div class="md:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+                Tu negocio merece estar en internet
+              </h1>
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                Diseño páginas web que conectan con tus clientes y soluciones digitales que ayudan a impulsar tu negocio
+              </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center gap-gutter-md pt-gutter-xs">
+              <a href="https://wa.me/573025239575" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-lg py-3.5 font-label text-label-lg shadow-sm transition duration-state-change ease-state-change hover:bg-primary-container hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 active:translate-y-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Solicitar información por WhatsApp</span>
+              </a>
+
+              <a href="#servicios" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface px-gutter-lg py-3.5 font-label text-label-lg transition duration-state-change ease-state-change hover:bg-secondary-container hover:text-on-secondary-container hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 active:translate-y-0">
+                <span data-design-text-token="label-lg">Ver mis servicios</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="md:col-span-6 grid grid-cols-12 items-end gap-gutter-md">
+            <div class="col-span-7 rounded-xl bg-surface-container p-gutter-sm border border-outline-variant shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDpRFVTxxy4qVwdZzg6AzphfpAzcAySYTAnyHcNB3iihTPU5SgTq7p6c6Ds4zSHcoaPZM6UhlQ9r_xAc1AQihG_V1EWYRO9p75HrssGwIWrycGcvJWMqCXMkEmcG2ERYkH6mC1PfzwJB_WLO_cjvRzzIrmJVnsRjUUa1PmC4wlqGw22dxpkGyYi6sW7q-_DEX6sS3wndeav1g6SIHavJ5PCIyE4sdp5AqCGhj_a0aXPN_Xa0OarvlQ7hYo" alt="Fotografía profesional de Eliana, fundadora de ELIANA.WEB" class="w-full aspect-[3/4] object-cover object-top rounded-lg" data-stitch-original-src="3de16d84947f3f35===../../uploads/whatsapp-image-2026-12-26-at-12-06-15-pm-2c3a58.jpg">
+            </div>
+            <div class="col-span-5 rounded-xl bg-surface-container p-gutter-sm border border-outline-variant shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPQe3b1q4fnlF5ASnUQ3CQhnREzZws5vcfpFNckTE6o479MoDZFA-aFu5SSlS-qSJLCawXj0L74zxyNEYZO88vJzcDDxeP9jQRU5aj7afnvEK96t80Coxx5l9RtIt6pKcq_AM5_cSsBvtgFC0arGYoc0XkevriR_ZLbnzFGyFthU3kpWy_9ZWxeYS8mL0BJFjC_gi4VjMRjjzC6TMb4aJgVljTlY1Yn18j3StdHUuzXwl652O1WdzELDml" alt="Presentación comercial de diseño web y soluciones digitales ELIANA.WEB" class="w-full aspect-square object-cover rounded-lg" data-stitch-original-src="52e15bb62990c1db===../../uploads/whatsapp-image-2026-12-26-at-12-06-15-pm-39248b.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 2: SERVICIOS -->
+      <section id="servicios" class="reveal-section bg-surface-container-low py-section-sm md:py-section-lg border-y border-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Servicios
+            </h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Soluciones digitales y apoyo administrativo pensados para emprendedores, profesionales y pequeños negocios.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- Categoría 1: Diseño de páginas web -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md rounded-xl bg-surface-container-lowest border border-outline-variant p-gutter-xl shadow-sm transition duration-state-change ease-state-change hover:-translate-y-1 hover:shadow-md">
+              <header class="flex items-center gap-gutter-md">
+                <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-md bg-secondary-container text-on-secondary-container">
+                  <span class="material-symbols-outlined text-[24px]" aria-hidden="true">web</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-on-surface text-balance" data-design-text-token="headline-sm">
+                  Diseño de páginas web
+                </h3>
+              </header>
+
+              <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-on-surface-variant">
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-1 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Landing pages para negocios locales y emprendedores.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-1 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Diseño moderno, adaptable a celulares y computadores.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-1 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Botón directo a WhatsApp.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-1 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Integración de redes sociales.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-1 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Formulario de contacto.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-1 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Secciones personalizadas según el tipo de negocio y las necesidades del cliente.</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Categoría 2: Catálogos digitales -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md rounded-xl bg-surface-container-lowest border border-outline-variant p-gutter-xl shadow-sm transition duration-state-change ease-state-change hover:-translate-y-1 hover:shadow-md">
+              <header class="flex items-center gap-gutter-md">
+                <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-md bg-secondary-container text-on-secondary-container">
+                  <span class="material-symbols-outlined text-[24px]" aria-hidden="true">auto_stories</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">
+                  Catálogos digitales
+                </h3>
+              </header>
+
+              <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-on-surface-variant">
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-1 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Catálogos de productos y servicios.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-1 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Presentación visual de productos.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-1 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Diseños organizados y atractivos para compartir por WhatsApp y redes sociales.</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Categoría 3: Apoyo administrativo y digital -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md rounded-xl bg-surface-container-lowest border border-outline-variant p-gutter-xl shadow-sm transition duration-state-change ease-state-change hover:-translate-y-1 hover:shadow-md">
+              <header class="flex items-center gap-gutter-md">
+                <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-md bg-secondary-container text-on-secondary-container">
+                  <span class="material-symbols-outlined text-[24px]" aria-hidden="true">description</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">
+                  Apoyo administrativo y digital
+                </h3>
+              </header>
+
+              <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-on-surface-variant">
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-1 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Elaboración, redacción y formato de documentos.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-1 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Organización de información.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-1 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Digitación y elaboración de documentos administrativos.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-1 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Presentaciones y piezas gráficas.</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-1 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Mantenimiento de PC.</span>
+                </li>
+              </ul>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 3: SOBRE MÍ -->
+      <section id="sobre-mi" class="reveal-section py-section-sm md:py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl">
+          <div class="rounded-xl bg-surface-container-lowest border border-outline-variant p-gutter-xl md:p-12 shadow-sm grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-xl">
+            <div class="md:col-span-5">
+              <div class="rounded-lg bg-surface-container p-gutter-sm border border-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-E5HfLLaMxCUnZBxbF6aXdX3b7rrBL3FNTUlMFfsZeGYpoP2LyUfx_gzKSqUbJPEuG66X455fk1D8WnV_1yGKj8HEPNBW4rEzi9qaUkY3C0L8Js-NwVUH0oNtXBhBP4AmdZwf2SgqAx7Y-YDDHvNnlN0GShqRPCeW6vE77aNK-NvdbqSWlU38ycfzbo7KSKUFZhmlgecMMH-yk2XMLl7SUwLuXanAQP2GHBTuxPvJFYznK-qMPXZzwd8" alt="Ilustración del espacio de trabajo profesional de Eliana" class="w-full aspect-[4/5] object-cover rounded-md" data-stitch-original-src="684a6afa8d7fb291===../../uploads/whatsapp-image-2026-12-26-at-12-06-15-pm-ed20f9.jpg">
+              </div>
+            </div>
+
+            <div class="md:col-span-7 flex flex-col gap-gutter-lg">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                Detrás de Eliana.Web
+              </h2>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Soy tecnóloga en Análisis y Desarrollo de Software. Me apasiona la tecnología, el diseño web y la creación de soluciones prácticas. Trabajo con compromiso, atención al detalle y comunicación cercana para ayudar a personas y negocios a presentar mejor sus ideas y servicios.
+              </p>
+              <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+                <span class="inline-flex items-center gap-gutter-xs rounded-full bg-surface-container px-gutter-md py-1.5 font-label text-label-sm text-on-surface">
+                  <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">verified</span>
+                  <span data-design-text-token="label-sm">Compromiso</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs rounded-full bg-surface-container px-gutter-md py-1.5 font-label text-label-sm text-on-surface">
+                  <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">tune</span>
+                  <span data-design-text-token="label-sm">Atención al detalle</span>
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs rounded-full bg-surface-container px-gutter-md py-1.5 font-label text-label-sm text-on-surface">
+                  <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">forum</span>
+                  <span data-design-text-token="label-sm">Comunicación cercana</span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 4: CONTACTO -->
+      <section id="contacto" class="reveal-section bg-surface-container-low py-section-sm md:py-section-lg border-t border-outline-variant">
+        <div class="max-w-5xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Hagamos realidad tu proyecto
+            </h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Cuéntame qué necesitas y encontremos juntos una solución
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- WhatsApp -->
+            <a href="https://wa.me/573025239575" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full flex items-center gap-gutter-md rounded-xl bg-surface-container-lowest border border-outline-variant p-gutter-lg shadow-sm transition duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-md bg-secondary-container text-on-secondary-container">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">chat</span>
+              </div>
+              <div class="min-w-0">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">WhatsApp</h3>
+                <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">302 523 9575</p>
+              </div>
+            </a>
+
+            <!-- Correo -->
+            <a href="mailto:elianaarenas972@gmail.com" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full flex items-center gap-gutter-md rounded-xl bg-surface-container-lowest border border-outline-variant p-gutter-lg shadow-sm transition duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-md bg-secondary-container text-on-secondary-container">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">mail</span>
+              </div>
+              <div class="min-w-0">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Correo</h3>
+                <p class="font-body text-body-md text-on-surface-variant break-all" data-design-text-token="body-md">elianaarenas972@gmail.com</p>
+              </div>
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/eliweb10/" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full flex items-center gap-gutter-md rounded-xl bg-surface-container-lowest border border-outline-variant p-gutter-lg shadow-sm transition duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-md bg-secondary-container text-on-secondary-container">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">photo_camera</span>
+              </div>
+              <div class="min-w-0">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Instagram</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">@eliweb10</p>
+              </div>
+            </a>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Pie de página sencillo -->
+    <footer class="bg-surface border-t border-outline-variant pt-gutter-xl pb-24">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">ELIANA.WEB</span>
+        <p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">
+          Soluciones digitales para tu negocio
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Botón flotante de WhatsApp siempre visible -->
+  <a href="https://wa.me/573025239575" target="_blank" rel="noopener noreferrer" aria-label="Solicitar información por WhatsApp" class="fixed bottom-6 right-6 z-40 inline-flex items-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-md py-3.5 shadow-lg transition duration-state-change ease-state-change hover:bg-primary-container hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">chat</span>
+    <span class="hidden sm:inline font-label text-label-lg" data-design-text-token="label-lg">WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      const toggleBtn = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (toggleBtn && mobileMenu && menuIcon) {
+        toggleBtn.addEventListener('click', function () {
+          const isHidden = mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden');
+          toggleBtn.setAttribute('aria-expanded', String(isHidden));
+          menuIcon.textContent = isHidden ? 'close' : 'menu';
+        });
+
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.classList.add('hidden');
+            toggleBtn.setAttribute('aria-expanded', 'false');
+            menuIcon.textContent = 'menu';
+          });
+        });
+      }
+
+    })();
+  </script>
+
+
+</body></html>

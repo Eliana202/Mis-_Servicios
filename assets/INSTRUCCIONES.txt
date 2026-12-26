@@ -1,0 +1,15 @@
+Carpeta assets de ELIANA.WEB
+==============================
+
+Las tres fotografías actuales están vinculadas con sus URL originales desde index.html
+para conservar exactamente tus imágenes sin perder calidad.
+
+Si deseas usarlas sin conexión a internet (de forma local):
+1. Guarda tus imágenes en esta carpeta con estos nombres:
+   - eliana-portrait.jpg
+   - tu-idea-una-pagina.jpg
+   - espacio-trabajo.jpg
+2. Cambia en index.html el atributo src (y data-lightbox-src) por:
+   - ./assets/eliana-portrait.jpg
+   - ./assets/tu-idea-una-pagina.jpg
+   - ./assets/espacio-trabajo.jpg

@@ -1,0 +1,6 @@
+{
+  "name": "ELIANA.WEB",
+  "description": "Diseño de páginas web, catálogos digitales y soluciones digitales para emprender e impulsar tu negocio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
